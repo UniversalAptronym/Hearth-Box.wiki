@@ -11,3 +11,4 @@ This guide will show you how to set up a secure, end-to-end encrypted, self-host
 
 While no form of digital communication is definitively secure, encrypted self-hosted communication systems are far more difficult to usefully surveil, interfere with, or ban. The Locus Server is infinitely more secure than communicating with programs like WhatsApp or Discord, which can read every message you've ever sent and regularly cooperate with governments' requests to access users' messages and other data. However, the Locus Server will not protect you from `spyware installed directly on your computer <https://www.nbcnews.com/id/wbna3341694>`_ which gains access to your passwords and server account.
 
+*Author's note, 29 December 2024: This is a work in progress, so much of the content is missing from this guide. Please be patient while we fill it out.*
